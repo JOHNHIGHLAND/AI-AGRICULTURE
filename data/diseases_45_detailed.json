@@ -1,0 +1,362 @@
+[
+  {
+    "code": "khoe_manh",
+    "name": "Cây khỏe mạnh bình thường",
+    "group": "Khỏe mạnh",
+    "sci": "Healthy plant",
+    "symptom": "Lá xanh tươi đồng đều, không đốm bệnh, đọt non phát triển tốt",
+    "visual": "healthy"
+  },
+  {
+    "code": "dao_on",
+    "name": "Đạo ôn lá",
+    "group": "Nấm",
+    "sci": "Pyricularia oryzae",
+    "symptom": "Đốm hình thoi, tâm xám trắng, viền nâu đậm",
+    "visual": "spots"
+  },
+  {
+    "code": "dao_on_co_bong",
+    "name": "Đạo ôn cổ bông / cổ lá",
+    "group": "Nấm",
+    "sci": "Magnaporthe oryzae",
+    "symptom": "Vết thâm đen teo thắt ở cổ lá hoặc cổ bông",
+    "visual": "spots"
+  },
+  {
+    "code": "phan_trang",
+    "name": "Phấn trắng",
+    "group": "Nấm",
+    "sci": "Oidium / Erysiphe spp.",
+    "symptom": "Lớp bột trắng như phấn phủ mặt trên lá và chồi non",
+    "visual": "mildew"
+  },
+  {
+    "code": "suong_mai",
+    "name": "Sương mai / Mốc sương",
+    "group": "Nấm",
+    "sci": "Phytophthora infestans",
+    "symptom": "Vết úng nước xanh xám, mặt dưới mốc trắng mịn",
+    "visual": "mildew"
+  },
+  {
+    "code": "than_thu",
+    "name": "Thán thư",
+    "group": "Nấm",
+    "sci": "Colletotrichum spp.",
+    "symptom": "Đốm tròn đồng tâm nâu đen, rìa vàng, có thể thủng lá",
+    "visual": "spots"
+  },
+  {
+    "code": "ri_sat",
+    "name": "Rỉ sắt",
+    "group": "Nấm",
+    "sci": "Puccinia / Hemileia spp.",
+    "symptom": "Ổ bào tử màu cam nâu/vàng rỉ nổi mặt dưới lá",
+    "visual": "rust"
+  },
+  {
+    "code": "nam_hong",
+    "name": "Nấm hồng",
+    "group": "Nấm",
+    "sci": "Erythricium salmonicolor",
+    "symptom": "Mảng phấn màu hồng cam bám quanh cành và gốc lá",
+    "visual": "rust"
+  },
+  {
+    "code": "vang_la_thoi_re",
+    "name": "Vàng lá thối rễ",
+    "group": "Nấm",
+    "sci": "Fusarium / Phytophthora",
+    "symptom": "Lá vàng từ gân lan ra, cây héo rũ, rễ đen thối",
+    "visual": "yellow"
+  },
+  {
+    "code": "dom_la_nau",
+    "name": "Đốm lá nâu",
+    "group": "Nấm",
+    "sci": "Cercospora / Bipolaris",
+    "symptom": "Nhiều đốm nâu nhỏ hình tròn hoặc bầu dục rải rác",
+    "visual": "spots"
+  },
+  {
+    "code": "dom_vong",
+    "name": "Đốm vòng / Cháy lá sớm",
+    "group": "Nấm",
+    "sci": "Alternaria solani",
+    "symptom": "Vết bệnh có nhiều vòng tròn đồng tâm nâu đen",
+    "visual": "spots"
+  },
+  {
+    "code": "kho_van",
+    "name": "Khô vằn / Đốm vằn",
+    "group": "Nấm",
+    "sci": "Rhizoctonia solani",
+    "symptom": "Vết loang lổ da báo ở bẹ lá sát mặt nước/đất",
+    "visual": "spots"
+  },
+  {
+    "code": "bo_hong",
+    "name": "Nấm bồ hóng (Muội đen)",
+    "group": "Nấm",
+    "sci": "Capnodium spp.",
+    "symptom": "Lớp màng đen như nhọ nồi phủ mặt lá",
+    "visual": "spots"
+  },
+  {
+    "code": "thoi_nhun_nam",
+    "name": "Thối thân / Xì mủ",
+    "group": "Nấm",
+    "sci": "Phytophthora palmivora",
+    "symptom": "Vết sẫm màu chảy nhựa nâu đỏ ở thân/cành",
+    "visual": "blight"
+  },
+  {
+    "code": "dom_rong",
+    "name": "Đốm rong / Tảo đỏ",
+    "group": "Nấm",
+    "sci": "Cephaleuros virescens",
+    "symptom": "Đốm tròn nhung màu xanh rêu hoặc cam đỏ trên lá già",
+    "visual": "rust"
+  },
+  {
+    "code": "bac_la",
+    "name": "Bạc lá / Cháy bìa lá",
+    "group": "Vi khuẩn",
+    "sci": "Xanthomonas oryzae",
+    "symptom": "Mép lá cháy vàng trắng kéo dài dọc từ chóp xuống",
+    "visual": "blight"
+  },
+  {
+    "code": "heo_xanh",
+    "name": "Héo xanh vi khuẩn",
+    "group": "Vi khuẩn",
+    "sci": "Ralstonia solanacearum",
+    "symptom": "Cây héo đột ngột khi lá vẫn còn xanh",
+    "visual": "yellow"
+  },
+  {
+    "code": "loet_vi_khuan",
+    "name": "Loét vi khuẩn (Canker)",
+    "group": "Vi khuẩn",
+    "sci": "Xanthomonas citri",
+    "symptom": "Vết nổi sần sùi nâu, xung quanh có quầng vàng",
+    "visual": "spots"
+  },
+  {
+    "code": "thoi_nhun_vk",
+    "name": "Thối nhũn vi khuẩn",
+    "group": "Vi khuẩn",
+    "sci": "Pectobacterium carotovorum",
+    "symptom": "Mô lá/thân nhũn nước, bốc mùi hôi tanh",
+    "visual": "blight"
+  },
+  {
+    "code": "dom_la_vk",
+    "name": "Đốm lá góc cạnh",
+    "group": "Vi khuẩn",
+    "sci": "Pseudomonas syringae",
+    "symptom": "Vết úng nước bị giới hạn bởi gân lá tạo góc cạnh",
+    "visual": "spots"
+  },
+  {
+    "code": "kham_la",
+    "name": "Khảm lá do virus",
+    "group": "Virus",
+    "sci": "TMV / CMV",
+    "symptom": "Lá loang lổ mảng xanh đậm – xanh nhạt, biến dạng",
+    "visual": "yellow"
+  },
+  {
+    "code": "xoan_la_virus",
+    "name": "Xoăn vàng lá (TYLCV)",
+    "group": "Virus",
+    "sci": "Begomovirus",
+    "symptom": "Lá non nhỏ lại, mép cuộn lên hình chén, vàng mép",
+    "visual": "yellow"
+  },
+  {
+    "code": "vang_lun",
+    "name": "Vàng lùn / Lùn xoắn lá",
+    "group": "Virus",
+    "sci": "RGSV / RRSV",
+    "symptom": "Cây lùn tịt, lá vàng cam rũ xuống hoặc xoắn gân",
+    "visual": "yellow"
+  },
+  {
+    "code": "dom_vong_virus",
+    "name": "Đốm vòng virus (PRSV)",
+    "group": "Virus",
+    "sci": "PRSV",
+    "symptom": "Vết vòng tròn vàng xanh xen kẽ trên lá và quả",
+    "visual": "yellow"
+  },
+  {
+    "code": "nhen_do",
+    "name": "Nhện đỏ hại lá",
+    "group": "Sâu hại",
+    "sci": "Tetranychus spp.",
+    "symptom": "Lá bạc màu, chấm vàng li ti, có tơ mịn mặt dưới",
+    "visual": "pest"
+  },
+  {
+    "code": "bo_tri",
+    "name": "Bọ trĩ (Bù lạch)",
+    "group": "Sâu hại",
+    "sci": "Thrips spp.",
+    "symptom": "Lá non quăn queo, mép cháy nâu, mặt dưới bóng",
+    "visual": "pest"
+  },
+  {
+    "code": "ray_mem",
+    "name": "Rầy mềm / Rệp sáp",
+    "group": "Sâu hại",
+    "sci": "Aphididae / Pseudococcidae",
+    "symptom": "Đọt non xoăn, cụm rệp trắng/xanh bám mặt dưới",
+    "visual": "mildew"
+  },
+  {
+    "code": "sau_ve_bua",
+    "name": "Sâu vẽ bùa",
+    "group": "Sâu hại",
+    "sci": "Phyllocnistis citrella",
+    "symptom": "Đường hầm ngoằn ngoèo trắng bạc dưới biểu bì lá",
+    "visual": "pest"
+  },
+  {
+    "code": "sau_to",
+    "name": "Sâu tơ / Sâu ăn lá",
+    "group": "Sâu hại",
+    "sci": "Plutella xylostella",
+    "symptom": "Lá bị cắn thủng lỗ chỗ hoặc chỉ còn gân lá",
+    "visual": "pest"
+  },
+  {
+    "code": "ray_nau",
+    "name": "Rầy nâu chích hút",
+    "group": "Sâu hại",
+    "sci": "Nilaparvata lugens",
+    "symptom": "Cháy rầy từng chòm tròn, gốc thân nhiều rầy nâu",
+    "visual": "blight"
+  },
+  {
+    "code": "buom_trang",
+    "name": "Bướm phấn trắng",
+    "group": "Sâu hại",
+    "sci": "Bemisia tabaci",
+    "symptom": "Chạm nhẹ thấy đàn ruồi trắng bay lên, lá vàng",
+    "visual": "mildew"
+  },
+  {
+    "code": "bo_nhay",
+    "name": "Bọ nhảy / Bọ cánh cứng",
+    "group": "Sâu hại",
+    "sci": "Phyllotreta spp.",
+    "symptom": "Rất nhiều lỗ thủng nhỏ tròn như đầu kim trên lá",
+    "visual": "pest"
+  },
+  {
+    "code": "tuyen_trung",
+    "name": "Tuyến trùng hại rễ",
+    "group": "Sâu hại",
+    "sci": "Meloidogyne spp.",
+    "symptom": "Cây còi cọc vàng lá dù tưới đủ, rễ có nốt sưng",
+    "visual": "yellow"
+  },
+  {
+    "code": "thieu_dam",
+    "name": "Thiếu đạm (N)",
+    "group": "Dinh dưỡng",
+    "sci": "Nitrogen deficiency",
+    "symptom": "Lá già vàng đều toàn bộ, cây thấp còi",
+    "visual": "yellow"
+  },
+  {
+    "code": "thieu_lan",
+    "name": "Thiếu lân (P)",
+    "group": "Dinh dưỡng",
+    "sci": "Phosphorus deficiency",
+    "symptom": "Lá xanh đậm ánh tím/đỏ ở mép lá",
+    "visual": "blight"
+  },
+  {
+    "code": "thieu_kali",
+    "name": "Thiếu kali (K)",
+    "group": "Dinh dưỡng",
+    "sci": "Potassium deficiency",
+    "symptom": "Mép và chóp lá già cháy vàng nâu khô",
+    "visual": "blight"
+  },
+  {
+    "code": "thieu_sat",
+    "name": "Thiếu sắt (Fe)",
+    "group": "Dinh dưỡng",
+    "sci": "Iron chlorosis",
+    "symptom": "Lá non vàng nhạt nhưng hệ gân lá vẫn xanh rõ",
+    "visual": "yellow"
+  },
+  {
+    "code": "thieu_magie",
+    "name": "Thiếu magie (Mg)",
+    "group": "Dinh dưỡng",
+    "sci": "Magnesium deficiency",
+    "symptom": "Lá già vàng giữa các gân, tạo hình xương cá",
+    "visual": "yellow"
+  },
+  {
+    "code": "thieu_canxi",
+    "name": "Thiếu canxi (Ca)",
+    "group": "Dinh dưỡng",
+    "sci": "Calcium deficiency",
+    "symptom": "Đọt non quăn, chóp lá cháy nâu, thối đít trái",
+    "visual": "blight"
+  },
+  {
+    "code": "thieu_kem",
+    "name": "Thiếu kẽm (Zn)",
+    "group": "Dinh dưỡng",
+    "sci": "Zinc deficiency",
+    "symptom": "Lá non nhỏ hẹp, mọc thành chùm hoa thị",
+    "visual": "yellow"
+  },
+  {
+    "code": "chay_nang",
+    "name": "Cháy nắng / Sốc nhiệt",
+    "group": "Sinh lý",
+    "sci": "Heat / Sun scorch",
+    "symptom": "Vết khô nâu giòn tại vùng đón nắng trực tiếp",
+    "visual": "blight"
+  },
+  {
+    "code": "ngap_ung",
+    "name": "Ngập úng / Thiếu oxy rễ",
+    "group": "Sinh lý",
+    "sci": "Waterlogging",
+    "symptom": "Lá vàng rũ toàn cây, đất sũng nước kéo dài",
+    "visual": "yellow"
+  },
+  {
+    "code": "kho_han",
+    "name": "Thiếu nước / Hạn hán",
+    "group": "Sinh lý",
+    "sci": "Drought stress",
+    "symptom": "Lá héo rũ, cuộn tròn để giảm thoát hơi nước",
+    "visual": "blight"
+  },
+  {
+    "code": "ngo_doc_phan",
+    "name": "Ngộ độc phân bón",
+    "group": "Sinh lý",
+    "sci": "Fertilizer burn",
+    "symptom": "Mép lá cháy khô đồng loạt sau khi bón quá liều",
+    "visual": "blight"
+  },
+  {
+    "code": "ngo_doc_phen",
+    "name": "Ngộ độc phèn / Đất chua",
+    "group": "Sinh lý",
+    "sci": "Acid sulfate toxicity",
+    "symptom": "Lá có chấm nâu đỏ (đốm gỉ), rễ kém phát triển",
+    "visual": "rust"
+  }
+]
